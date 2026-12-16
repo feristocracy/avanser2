@@ -41,7 +41,20 @@
                     <a href="#quienes-somos" class="hover:text-avanserRed hover:underline hover:underline-offset-6 hover:decoration-4 hover:decoration-avanserYellow">Quiénes somos</a>
                     <a href="#servicios" class="hover:text-avanserRed hover:underline hover:underline-offset-6 hover:decoration-4 hover:decoration-avanserYellow">Servicios</a>
                     <a href="#clientes" class="hover:text-avanserRed hover:underline hover:underline-offset-6 hover:decoration-4 hover:decoration-avanserYellow">Clientes</a>
-                    <a href="#presencia" class="hover:text-avanserRed hover:underline hover:underline-offset-6 hover:decoration-4 hover:decoration-avanserYellow">Presencia</a>
+                    <div class="relative">
+                        <button type="button" id="desktop-submenu-btn" class="inline-flex items-center gap-1.5 uppercase hover:text-avanserRed hover:underline hover:underline-offset-6 hover:decoration-4 hover:decoration-avanserYellow focus:outline-none cursor-pointer"
+                        >
+                            Presencia
+                            <svg id="desktop-submenu-icon" class="w-3.5 h-3.5 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="desktop-submenu" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 hidden">
+                            <div class="bg-white rounded shadow-lg border border-slate-100 py-2 min-w-48 text-slate-700 normal-case text-center">
+                                <a href="#centros-servicio" class="block px-6 py-2.5 uppercase text-xs hover:bg-slate-50 hover:text-avanserRed">Centros de Servicio</a>
+                            </div>
+                        </div>
+                    </div>
                     <a href="#contacto" class="hover:text-avanserRed hover:underline hover:underline-offset-6 hover:decoration-4 hover:decoration-avanserYellow">Contacto</a>
                 </nav>
 
@@ -59,7 +72,19 @@
                     <a href="#quienes-somos" class="px-6 py-4 border-b border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link">Quiénes somos</a>
                     <a href="#servicios" class="px-6 py-4 border-b border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link">Servicios</a>
                     <a href="#clientes" class="px-6 py-4 border-b border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link">Clientes</a>
-                    <a href="#presencia" class="px-6 py-4 border-b border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link">Presencia</a>
+                    <div class="border-b border-slate-50">
+                        <div class="flex items-center justify-between">
+                            <a href="#presencia" class="flex-1 px-6 py-4 hover:bg-slate-50 hover:text-avanserRed submenu-presencia-toggle">Presencia</a>
+                            <button type="button" id="submenu-presencia-btn" class="px-6 py-4 focus:outline-none" aria-label="Abrir submenú de Presencia">
+                                <svg id="submenu-presencia-icon" class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div id="submenu-presencia" class="hidden">
+                            <a href="#centros-servicio" class="block px-6 py-4 pl-10 border-t border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link text-slate-500">Centros de Servicio</a>
+                        </div>
+                    </div>
                     <a href="#contacto" class="px-6 py-4 border-b border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link">Contacto</a>
                     <a href="#contacto" class="px-6 py-4 bg-avanserRed text-white text-center mobile-link">Reservar ahora</a>
                 </nav>
@@ -78,23 +103,23 @@
             <div class="z-10 mx-auto w-full max-w-7xl px-6 md:px-20 pt-10">
                 <div class="w-full h-full text-center md:text-left">
 
-                    <p class="tracking-tight text-lg md:text-2xl font-title font-bold uppercase tracking-[0.25em] text-avanserYellow drop-shadow-[0_0_30px_rgba(255,255,255,0.8)]">
+                    <p class="reveal-load tracking-tight text-lg md:text-2xl font-title font-bold uppercase tracking-[0.25em] text-avanserYellow drop-shadow-[0_0_30px_rgba(255,255,255,0.8)]" style="animation-delay: 0.1s">
                         Ingeniería de precisión
                     </p>
 
-                    <h1 class="mt-2 text-4xl font-title font-bold uppercase leading-tight text-slate-900 md:text-6xl drop-shadow-[0_0_10px_rgba(255,255,255,0.9)]">
+                    <h1 class="reveal-load mt-2 text-4xl font-title font-bold uppercase leading-tight text-slate-900 md:text-6xl drop-shadow-[0_0_10px_rgba(255,255,255,0.9)]" style="animation-delay: 0.3s">
                         Servicios especializados
                         <span class="block text-avanserRed drop-shadow-[0_0_10px_rgba(255,255,255,0.9)]">en flotillas</span>
                     </h1>
 
-                    <p class="mt-4 md:mt-0 md:mr-0 max-w-full md:max-w-xl text-base md:text-lg font-text font-weight-bold leading-relaxed drop-shadow-[0_0_10px_rgba(255,255,255,0.9)]">
+                    <p class="reveal-load mt-4 md:mt-0 md:mr-0 max-w-full md:max-w-xl text-base md:text-lg font-text font-weight-bold leading-relaxed drop-shadow-[0_0_10px_rgba(255,255,255,0.9)]" style="animation-delay: 0.5s">
                         Mantenimiento preventivo, correctivo y administración de flotillas con cobertura nacional.
                     </p>
 
-                    <div class="mt-8 h-2 w-24 bg-yellow-400 mx-auto md:ml-0"></div>
+                    <div class="reveal-load mt-8 h-2 w-24 bg-yellow-400 mx-auto md:ml-0" style="animation-delay: 0.7s"></div>
 
                     <a href="#contacto"
-                       class="mt-10 mx-auto md:ml-auto md:mr-0 flex w-fit bg-red-600 px-10 py-4 text-sm font-title font-bold uppercase text-white shadow-lg transition hover:bg-red-700 justify-center md:justify-between rounded tracking-wide">
+                       class="reveal-load mt-10 mx-auto md:ml-auto md:mr-0 flex w-fit bg-red-600 px-10 py-4 text-sm font-title font-bold uppercase text-white shadow-lg transition hover:bg-red-700 justify-center md:justify-between rounded tracking-wide" style="animation-delay: 0.9s">
                         Agenda tu cita
                     </a>
 
@@ -104,10 +129,52 @@
 
         {{-- Quiénes somos --}}
 
+        <style>
+            @keyframes stat-fade-up {
+                from { opacity: 0; transform: translateY(24px); }
+                to   { opacity: 1; transform: translateY(0); }
+            }
+            .stat-animate {
+                opacity: 0;
+                animation: stat-fade-up 0.7s ease-out forwards;
+            }
+
+            /* Animación inmediata al cargar (hero y elementos visibles) */
+            @keyframes reveal-load-up {
+                from { opacity: 0; transform: translateY(30px); }
+                to   { opacity: 1; transform: translateY(0); }
+            }
+            .reveal-load {
+                opacity: 0;
+                animation: reveal-load-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            }
+
+            /* Animación al hacer scroll */
+            .reveal {
+                opacity: 0;
+                transform: translateY(32px);
+                transition: opacity 0.7s ease-out, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+            .reveal.is-visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            .reveal-left { transform: translateX(-40px); }
+            .reveal-right { transform: translateX(40px); }
+            .reveal-left.is-visible, .reveal-right.is-visible { transform: translateX(0); }
+
+            /* @media (prefers-reduced-motion: reduce) {
+                .reveal, .reveal-load { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
+            } */
+            /* @media (prefers-reduced-motion: reduce) {
+                .stat-animate { animation: none; opacity: 1; }
+            } */
+        </style>
+
         <div class="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8 py-8 px-4 bg-white mt-4">
-  
+
         <!-- Item 1: +10 años -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 stat-animate" style="animation-delay: 0.1s">
             <!-- Ícono Estrella/Destello -->
             <svg class="w-8 h-8 text-black" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/>
@@ -119,10 +186,10 @@
         </div>
 
         <!-- Separador -->
-        <div class="hidden md:block w-px h-12 bg-gray-200"></div>
+        <div class="hidden md:block w-1 h-12 bg-yellow-400"></div>
 
         <!-- Item 2: +20 estados -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 stat-animate" style="animation-delay: 0.3s">
             <!-- Ícono Mira/Objetivo -->
             <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <circle cx="12" cy="12" r="9"/>
@@ -135,10 +202,10 @@
         </div>
 
         <!-- Separador -->
-        <div class="hidden md:block w-px h-12 bg-gray-200"></div>
+        <div class="hidden md:block w-1 h-12 bg-yellow-400"></div>
 
         <!-- Item 3: Red de apoyo -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 stat-animate" style="animation-delay: 0.5s">
             <!-- Ícono Handshake -->
             <svg class="w-8 h-8 text-yellow-500" fill="currentColor" viewBox="0 0 640 512" xmlns="http://www.w3.org/2000/svg">
             <path d="M323.4 85.2l-96.8 78.4c-16.1 13-19.2 36.4-7 53.1c12.9 17.8 38 21.3 55.3 7.8l99.3-77.2c7-5.4 17-4.2 22.5 2.8s4.2 17-2.8 22.5l-20.9 16.2L512 316.8V128h-.7l-3.9-2.5L434.8 79c-15.3-9.8-33.2-15-51.4-15c-21.8 0-43 7.5-60 21.2zm22.8 124.4l-51.7 40.2C263 274.4 217.3 268 193.7 235.6c-22.2-30.5-16.6-73.1 12.7-96.8l83.2-67.3c-11.6-4.9-24.1-7.4-36.8-7.4C234 64 215.7 69.6 200 80l-72 48V352h28.2l91.4 83.4c19.6 17.9 49.9 16.5 67.8-3.1c5.5-6.1 9.2-13.2 10.7-20.6l17.9 15.8c19.6 17.9 49.9 16.6 67.8-3.1c4.5-4.9 7.8-10.6 9.9-16.5c19.4 13 45.8 10.3 62.1-7.5c17.9-19.5 16.6-49.9-2.9-67.8l-134.2-123z"/>
@@ -150,10 +217,10 @@
         </div>
 
         <!-- Separador -->
-        <div class="hidden md:block w-px h-12 bg-gray-200"></div>
+        <div class="hidden md:block w-1 h-12 bg-yellow-400"></div>
 
         <!-- Item 4: Atención -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 stat-animate" style="animation-delay: 0.7s">
             <!-- Ícono Engrane -->
             <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
@@ -170,13 +237,13 @@
 
         
 
-            <div class="overflow-hidden order-2 lg:order-1">
+            <div class="reveal reveal-left overflow-hidden order-2 lg:order-1">
                 <img src="{{ asset('images/avanser/quienessomos.png') }}"
                      alt="Mecánico dando servicio a vehículo"
                      class="w-full rounded-sm object-cover transition-transform duration-500 ease-in-out hover:scale-105">
             </div>
 
-            <div class="flex items-center border-l-4 lg:border-l-0 lg:border-r-4 border-yellow-400 bg-white p-6 md:p-2 rounded-sm order-1 lg:order-2">
+            <div class="reveal reveal-right flex items-center border-l-4 lg:border-l-0 lg:border-r-4 border-yellow-400 bg-white p-6 md:p-2 rounded-sm order-1 lg:order-2">
                 <div class="mx-auto max-w-lg text-left">
 
                     <div class="flex items-start gap-4">
@@ -215,19 +282,19 @@
         <section id="servicios" class="bg-slate-900 px-6 py-12 md:py-16">
             <div class="mx-auto max-w-7xl text-center">
 
-                <h2 class="text-3xl md:text-4xl font-black uppercase text-slate-100 font-title">
+                <h2 class="reveal text-3xl md:text-4xl font-black uppercase text-slate-100 font-title">
                     Nuestros servicios
                 </h2>
 
-                <div class="mx-auto mt-5 h-1 w-24 bg-yellow-400"></div>
+                <div class="reveal mx-auto mt-5 h-1 w-24 bg-yellow-400"></div>
 
-                <p class="mt-4 text-sm md:text-base text-slate-200 font-text max-w-[80%] md:max-w-[60%] mx-auto">
+                <p class="reveal mt-4 text-sm md:text-base text-slate-200 font-text max-w-[80%] md:max-w-[60%] mx-auto">
                     Un portafolio de servicios diseñado para mantener tus unidades en condiciones óptimas y reducir interrupciones operativas.
                 </p>
 
                 <div class="mt-10 md:mt-14 grid gap-8 md:grid-cols-3">
 
-                    <div class="rounded bg-white p-8 md:p-10 shadow-lg">
+                    <div class="reveal rounded bg-white p-8 md:p-10 shadow-lg" style="transition-delay: 0s">
                         <img src="{{ asset('images/avanser/motor.png') }}"
                              alt="Servicio preventivo"
                              class="h-16 md:h-35 w-auto mx-auto">
@@ -243,7 +310,7 @@
                         </a>
                     </div>
 
-                    <div class="rounded bg-white p-8 md:p-10 shadow-lg">
+                    <div class="reveal rounded bg-white p-8 md:p-10 shadow-lg" style="transition-delay: 0.15s">
                         <img src="{{ asset('images/avanser/cables.png') }}"
                              alt="Sistema correctivo"
                              class="h-16 md:h-35 w-auto mx-auto">
@@ -259,7 +326,7 @@
                         </a>
                     </div>
 
-                    <div class="rounded bg-white p-8 md:p-10 shadow-lg">
+                    <div class="reveal rounded bg-white p-8 md:p-10 shadow-lg" style="transition-delay: 0.3s">
                         <img src="{{ asset('images/avanser/llanta.png') }}"
                              alt="Neumáticos"
                              class="h-16 md:h-35 w-auto mx-auto">
@@ -278,25 +345,25 @@
                 </div>
 
                 <a href="#contacto"
-                   class="mt-12 md:mt-15 inline-flex bg-red-600 px-10 py-4 text-sm md:text-base font-title font-bold uppercase text-white transition hover:bg-red-700 rounded">
+                   class="reveal mt-12 md:mt-15 inline-flex bg-red-600 px-10 py-4 text-sm md:text-base font-title font-bold uppercase text-white transition hover:bg-red-700 rounded">
                     Más servicios
                 </a>
 
                 {{-- ¿Por qué elegir Avanser? --}}
                 <div class="mt-14 md:mt-20">
-                    <h3 class="text-3xl md:text-4xl font-black uppercase text-slate-100 font-title">
+                    <h3 class="reveal text-3xl md:text-4xl font-black uppercase text-slate-100 font-title">
                         ¿Por qué elegir Avanser?
                     </h3>
 
-                    <div class="mx-auto mt-5 h-1 w-24 bg-yellow-400"></div>
+                    <div class="reveal mx-auto mt-5 h-1 w-24 bg-yellow-400"></div>
 
-                    <p class="mt-4 text-base md:text-lg text-redBright font-title font-bold uppercase tracking-wide">
+                    <p class="reveal mt-4 text-base md:text-lg text-redBright font-title font-bold uppercase tracking-wide">
                         Tu aliado estratégico en el camino
                     </p>
 
                     <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
 
-                        <div class="rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400">
+                        <div class="reveal rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400" style="transition-delay: 0s">
                             <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-red-600/10">
                                 <svg class="h-7 w-7 text-red-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
@@ -308,7 +375,7 @@
                             </p>
                         </div>
 
-                        <div class="rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400">
+                        <div class="reveal rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400" style="transition-delay: 0.15s">
                             <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-red-600/10">
                                 <svg class="h-7 w-7 text-red-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
@@ -320,7 +387,7 @@
                             </p>
                         </div>
 
-                        <div class="rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400">
+                        <div class="reveal rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400" style="transition-delay: 0.3s">
                             <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-red-600/10">
                                 <svg class="h-7 w-7 text-red-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12c0-1.232.046-2.453.138-3.662a4.006 4.006 0 013.7-3.7 48.678 48.678 0 017.324 0 4.006 4.006 0 013.7 3.7c.017.22.032.441.046.662M4.5 12l-3-3m3 3l3-3m12 3c0 1.232-.046 2.453-.138 3.662a4.006 4.006 0 01-3.7 3.7 48.657 48.657 0 01-7.324 0 4.006 4.006 0 01-3.7-3.7c-.017-.22-.032-.441-.046-.662M19.5 12l-3 3m3-3l3 3"/>
@@ -332,7 +399,7 @@
                             </p>
                         </div>
 
-                        <div class="rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400">
+                        <div class="reveal rounded bg-white p-6 md:p-8 shadow-lg border-t-4 border-yellow-400" style="transition-delay: 0.45s">
                             <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-red-600/10">
                                 <svg class="h-7 w-7 text-red-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/>
@@ -354,7 +421,7 @@
         <section id="clientes" class="px-6 py-12 md:py-16">
             <div class="mx-auto grid max-w-7xl gap-8 rounded-lg bg-white p-6 md:p-15 shadow-lg lg:grid-cols-2 border-t-4 lg:border-t-0 lg:border-l-4 border-avanserRed">
 
-                <div class="text-center lg:text-left">
+                <div class="reveal reveal-left text-center lg:text-left">
                     <h2 class="text-3xl md:text-4xl font-bold uppercase text-slate-900 font-title">
                         Principales clientes
                     </h2>
@@ -383,7 +450,7 @@
                         animation-play-state: paused;
                     }
                 </style>
-                <div class="relative w-full overflow-hidden py-4 mt-6 lg:mt-0">
+                <div class="reveal reveal-right relative w-full overflow-hidden py-4 mt-6 lg:mt-0">
                     <!-- Gradientes para suavizar la entrada y salida -->
                     <div class="pointer-events-none absolute inset-0 z-10 w-full bg-gradient-to-r from-white via-transparent to-white"></div>
                     
@@ -411,17 +478,17 @@
 
         {{-- CTA --}}
         <section class="bg-yellow-50 px-6 py-12 md:py-16 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold uppercase text-slate-900 font-title">
+            <h2 class="reveal text-3xl md:text-4xl font-bold uppercase text-slate-900 font-title">
                 ¿Listo para encender el <span class="text-avanserYellow">rendimiento?</span>
             </h2>
 
-            <p class="mx-auto mt-4 md:mt-5 max-w-3xl text-base md:text-lg text-slate-700 font-text">
+            <p class="reveal mx-auto mt-4 md:mt-5 max-w-3xl text-base md:text-lg text-slate-700 font-text" style="transition-delay: 0.15s">
                 Cupos mensuales limitados para consultas de ingeniería personalizadas y auditorías de rendimiento.
                 Reserve su bahía de diagnóstico hoy.
             </p>
 
             <a href="#contacto"
-               class="mt-8 md:mt-10 inline-flex items-center justify-center bg-yellow-400 px-8 md:px-12 py-3 md:py-4 text-sm md:text-base font-title font-bold uppercase text-slate-900 transition hover:bg-yellow-300 rounded">
+               class="reveal mt-8 md:mt-10 inline-flex items-center justify-center bg-yellow-400 px-8 md:px-12 py-3 md:py-4 text-sm md:text-base font-title font-bold uppercase text-slate-900 transition hover:bg-yellow-300 rounded" style="transition-delay: 0.3s">
                 Agendar cita
                 <img src="{{ asset('images/avanser/citaicon.svg') }}"
                              alt="Agendar cita"
@@ -434,7 +501,7 @@
 
             <div class="mx-auto grid max-w-7xl gap-8 rounded-lg bg-slate-900 p-6 md:p-8 lg:grid-cols-2">
 
-                <div class="lg:pl-12 text-center lg:text-left">
+                <div class="reveal reveal-left lg:pl-12 text-center lg:text-left">
                     <h2 class="text-3xl md:text-4xl font-title font-black uppercase text-slate-200 lg:pt-10">
                         Presencia
                     </h2>
@@ -474,20 +541,20 @@
                     </div>
                 </div>
 
-                <div class="w-full h-[300px] md:h-[450px]">
+                <div class="reveal reveal-right w-full h-[300px] md:h-[450px]">
                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.6021152011735!2d-98.19066458965496!3d19.037246682084938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc0f1e6ca4197%3A0xac71e899d65b2ae2!2sAvanser%20-%20Centro%20de%20Servicio%20Automotriz!5e0!3m2!1ses-419!2smx!4v1783983467869!5m2!1ses-419!2smx" class="w-full h-full border-0 rounded" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </div>
 
             </div>
 
-            <div class="relative mt-20 mx-auto grid max-w-7xl gap-8 items-center rounded-lg p-6 md:p-10 shadow-lg lg:grid-cols-[1fr_auto_1fr] bg-cover bg-center">
+            <div id="centros-servicio" class="relative mt-20 mx-auto grid max-w-7xl gap-8 items-center rounded-lg p-6 md:p-10 shadow-lg lg:grid-cols-[1fr_auto_1fr] bg-cover bg-center scroll-mt-24">
 
                 <!-- 1. Capa de la imagen de fondo con transparencia (Ajusta opacity-30 a tu gusto) -->
                 <div class="absolute inset-0 z-0 bg-cover bg-center opacity-20"
                     style="background-image: url('{{ asset('images/avanser/flotilla.jpeg') }}');">
                 </div>
 
-                <div class="relative z-10 text-center lg:text-right mr-4">
+                <div class="reveal reveal-left relative z-10 text-center lg:text-right mr-4">
                     <h2 class="text-3xl md:text-4xl font-title font-black uppercase text-slate-900">
                         A nivel nacional
                     </h2>
@@ -504,7 +571,7 @@
 
                 <div class="relative z-10 hidden lg:block w-1 h-35 bg-yellow-400"></div>
 
-                <div class="relative z-10 flex justify-center">
+                <div class="reveal reveal-right relative z-10 flex justify-center">
                     <img src="{{ asset('images/avanser/mapamexico.png') }}"
                          alt="Cobertura a nivel nacional"
                          class="w-full max-w-md h-auto">
@@ -521,9 +588,9 @@
 
                     <img src="{{ asset('images/avanser/contacto.png') }}"
                          alt="Taller Avanser"
-                         class="w-full h-64 lg:h-full rounded-t-lg lg:rounded-l-lg lg:rounded-tr-none object-cover transition-transform duration-500 ease-in-out hover:scale-105">
+                         class="reveal reveal-left w-full h-64 lg:h-full rounded-t-lg lg:rounded-l-lg lg:rounded-tr-none object-cover transition-transform duration-500 ease-in-out hover:scale-105">
 
-                    <div class="p-6 md:p-8">
+                    <div class="reveal reveal-right p-6 md:p-8">
                         <h2 class="mb-6 md:mb-10 text-3xl md:text-4xl font-title font-black uppercase text-slate-900 text-center lg:text-left">
                         ¿Listo para trabajar con nosotros?
                         </h2>
@@ -560,7 +627,7 @@
 
         {{-- Footer --}}
         <footer class="border-t border-slate-200 px-6 py-8">
-            <div class="mx-auto flex max-w-7xl flex-col gap-4 text-xs font-bold uppercase text-slate-500 md:grid md:grid-cols-3 md:items-center text-center md:text-left">
+            <div class="reveal mx-auto flex max-w-7xl flex-col gap-4 text-xs font-bold uppercase text-slate-500 md:grid md:grid-cols-3 md:items-center text-center md:text-left">
                 <p><span class="text-red-600">Avanser</span> Centro de Servicio Automotriz</p>
 
                 <div class="flex flex-col md:flex-row flex-wrap gap-4 md:gap-6 justify-center">
@@ -736,6 +803,56 @@
             document.addEventListener('keydown', (e) => {
                 if (e.key === 'Escape') {
                     document.querySelectorAll('.fixed.z-50.flex').forEach(closeModal);
+                }
+            });
+
+            // Animaciones de entrada al hacer scroll
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+            // Submenú móvil: Presencia > Centros de Servicio
+            const submenuPresencia = document.getElementById('submenu-presencia');
+            const submenuIcon = document.getElementById('submenu-presencia-icon');
+
+            function toggleSubmenuPresencia() {
+                submenuPresencia.classList.toggle('hidden');
+                submenuIcon.classList.toggle('rotate-180');
+            }
+
+            document.getElementById('submenu-presencia-btn').addEventListener('click', toggleSubmenuPresencia);
+            document.querySelector('.submenu-presencia-toggle').addEventListener('click', (e) => {
+                e.preventDefault();
+                toggleSubmenuPresencia();
+            });
+
+            // Submenú escritorio: Presencia > Centros de Servicio
+            const desktopSubmenu = document.getElementById('desktop-submenu');
+            const desktopSubmenuBtn = document.getElementById('desktop-submenu-btn');
+            const desktopSubmenuIcon = document.getElementById('desktop-submenu-icon');
+
+            function toggleDesktopSubmenu() {
+                desktopSubmenu.classList.toggle('hidden');
+                desktopSubmenuIcon.classList.toggle('rotate-180');
+            }
+
+            desktopSubmenuBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleDesktopSubmenu();
+            });
+
+            // Cerrar el submenú de escritorio al hacer click fuera o en el enlace
+            desktopSubmenu.querySelector('a').addEventListener('click', toggleDesktopSubmenu);
+            document.addEventListener('click', (e) => {
+                if (!desktopSubmenu.classList.contains('hidden') && !desktopSubmenu.contains(e.target)) {
+                    toggleDesktopSubmenu();
                 }
             });
 
