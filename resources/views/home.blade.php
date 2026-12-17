@@ -258,7 +258,7 @@
                         <div class="flex flex-col items-start pb-2 bg-white font-sans">
                         <!-- Subtítulo superior -->
                         <span class="text-red-600 text-sm md:text-base font-bold tracking-widest uppercase mb-4">
-                            Quienes Somos
+                            Quienes SomosAAAA
                         </span>
                         
                         <!-- Título principal -->
