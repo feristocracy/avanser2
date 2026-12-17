@@ -18,6 +18,6 @@ jobs:
             port: 65002
             script: |
               cd domains/avanser.fermaldonadosolis.com/public_html
-              git pull origin main
+              git pull origin deploy
               /opt/alt/php85/usr/bin/php artisan optimize:clear
               /opt/alt/php85/usr/bin/php artisan optimize
