@@ -51,7 +51,11 @@
                         </button>
                         <div id="desktop-submenu" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 hidden">
                             <div class="bg-white rounded shadow-lg border border-slate-100 py-2 min-w-48 text-slate-700 normal-case text-center">
-                                <a href="#centros-servicio" class="block px-6 py-2.5 uppercase text-xs hover:bg-slate-50 hover:text-avanserRed">Centros de Servicio</a>
+                                <a 
+                                    href="#centros-servicio"
+                                    class="block px-6 py-2.5 uppercase text-xs hover:bg-slate-50 hover:text-avanserRed"
+                                    data-modal-target="modal-centros-servicio"
+                                >Centros de Servicio</a>
                             </div>
                         </div>
                     </div>
@@ -82,7 +86,11 @@
                             </button>
                         </div>
                         <div id="submenu-presencia" class="hidden">
-                            <a href="#centros-servicio" class="block px-6 py-4 pl-10 border-t border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link text-slate-500">Centros de Servicio</a>
+                            <a
+                                href="#centros-servicio"
+                                class="block px-6 py-4 pl-10 border-t border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link text-slate-500"
+                                data-modal-target="modal-centros-servicio"
+                            >Centros de Servicio</a>
                         </div>
                     </div>
                     <a href="#contacto" class="px-6 py-4 border-b border-slate-50 hover:bg-slate-50 hover:text-avanserRed mobile-link">Contacto</a>
@@ -644,6 +652,44 @@
 
     </main>
 
+    <div id="modal-centros-servicio"
+        class="fixed inset-0 z-50 hidden items-center justify-center p-4"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="centros-servicio-titulo">
+        <div class="js-modal-backdrop absolute inset-0 bg-slate-900/60"></div>
+
+        <div class="relative max-h-[90dvh] w-full max-w-4xl overflow-y-auto rounded-lg bg-white p-4 shadow-2xl sm:p-6">
+            <div class="mb-4 flex items-center justify-between gap-4">
+                <h2 id="centros-servicio-titulo"
+                    class="font-title text-xl font-black uppercase text-slate-900 sm:text-2xl">
+                    Centros de Servicio
+                </h2>
+
+                <button type="button"
+                        class="js-modal-close rounded px-3 py-2 text-sm font-bold text-slate-700 hover:bg-slate-100 cursor-pointer">
+                    Cerrar
+                </button>
+            </div>
+
+            <label for="buscar-centro" class="block text-sm font-semibold text-slate-700">
+                Busca por ciudad, estado o código postal
+            </label>
+            <input id="buscar-centro"
+                type="search"
+                placeholder="Ej. Puebla o 72500"
+                class="mt-1 w-full rounded border border-slate-300 px-3 py-2">
+
+            <p id="centros-servicio-resultados"
+            class="my-2 text-sm text-slate-600"
+            role="status"></p>
+
+            <div id="mapa-centros-servicio"
+                class="relative isolate h-[45dvh] min-h-[240px] max-h-[480px] rounded border border-slate-200"
+                aria-label="Mapa de centros de servicio"></div>
+        </div>
+    </div>
+
     {{-- Modal: Servicio Preventivo --}}
     <div id="modal-preventivo" class="fixed inset-0 z-50 hidden items-center justify-center px-4">
         <div class="js-modal-backdrop absolute inset-0 bg-slate-900/60 backdrop-blur-sm"></div>
@@ -767,6 +813,7 @@
                 modal.classList.remove('hidden');
                 modal.classList.add('flex');
                 document.body.classList.add('overflow-hidden');
+                modal.dispatchEvent(new Event('modal:opened'));
             }
 
             function closeModal(modal) {

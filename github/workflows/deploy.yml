@@ -1,0 +1,23 @@
+name: Deploy to Production
+
+on:
+  push:
+    branches:
+      - deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+        - name: Ejecutar despliegue vía SSH
+          uses: appleboy/ssh-action@v1.0.3
+          with:
+            host: ${{ secrets.SERVER_HOST }}
+            username: ${{ secrets.SERVER_USER }}
+            key: ${{ secrets.SERVER_SSH_KEY }}
+            port: 65002
+            script: |
+              cd domains/avanser.fermaldonadosolis.com/public_html
+              git pull origin main
+              /opt/alt/php85/usr/bin/php artisan optimize:clear
+              /opt/alt/php85/usr/bin/php artisan optimize
