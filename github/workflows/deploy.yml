@@ -16,7 +16,7 @@ jobs:
             username: ${{ secrets.SERVER_USER }}
             key: ${{ secrets.SERVER_SSH_KEY }}
             port: 65002
-            script: |
+            script:
               cd domains/avanser.fermaldonadosolis.com/public_html
               git pull origin deploy
               /opt/alt/php85/usr/bin/php artisan optimize:clear
